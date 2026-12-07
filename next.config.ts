@@ -16,6 +16,12 @@ const nextConfig: NextConfig = {
     return [
       { source: "/glitchcam", destination: "https://glitchcam-orcin.vercel.app/glitchcam" },
       { source: "/glitchcam/:path*", destination: "https://glitchcam-orcin.vercel.app/glitchcam/:path*" },
+      // brodymontag.com/fm1 is the firmware switcher for the M-VAVE FM-1: a static page in its own
+      // public repository (bmontt/fm1-web, GPL-3.0-only) on GitHub Pages. Its code stays out of this
+      // repository. All its links are relative, and its index.html adds a <base> element because
+      // the page arrives at /fm1 with no trailing slash.
+      { source: "/fm1", destination: "https://bmontt.github.io/fm1-web/index.html" },
+      { source: "/fm1/:path*", destination: "https://bmontt.github.io/fm1-web/:path*" },
     ];
   },
   async headers() {
