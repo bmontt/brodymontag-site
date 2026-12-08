@@ -1147,8 +1147,8 @@
           "IndexedDB",
           "Python"
         ],
-        "description": "A web page that installs community firmware on the M-VAVE FM-1 over USB MIDI, with a snapshot of the unit first. No test ran on a real FM-1 yet.",
-        "longDescription": "fm1 is a firmware switcher for the M-VAVE FM-1: a web page that installs a community firmware over USB MIDI. It uses Web MIDI with SysEx, so it needs Chrome or Edge on a computer. The page is plain static files, with no build step, no dependencies and no server code.\n\nThe page reads the identity of the firmware on the unit first. Then the user chooses a firmware from a list of 24. The page hosts 21 of them, each as the unchanged release file of a project with an open licence. Before an install, it checks the size, the SHA-256 and the identity of the package. It writes only after the user confirms each line of a \"get ready\" list.\n\nBefore a switch, the page can save a snapshot of the whole unit (1 MiB) in the browser. A later switch back can put that snapshot on the unit again, with the presets in it. A helper from M-Flasher reads the flash, and the page compares the read with a CRC-32 that the unit computes. The page names a snapshot from the firmware in it: it compares a CRC-32 of the firmware files with its packages.\n\nThe helper only reads before a fresh install. The install goes through the normal update route, which can continue after a stop. Only \"put a snapshot back\" writes through the helper.\n\nA simulated FM-1 inside the page runs each step for the demo and for the 26 tests. A Mac tool in the same repository does the same switch in the Terminal, with the unit in download mode.\n\nNo test ran on a real FM-1 yet, and the footer of the page says so. The repository is public under GPL-3.0-only. The project is not affiliated with M-VAVE.",
+        "description": "A web page that installs community firmware on the M-VAVE FM-1 over USB MIDI, with a snapshot of the unit first. One real FM-1 ran it so far.",
+        "longDescription": "fm1 is a firmware switcher for the M-VAVE FM-1: a web page that installs a community firmware over USB MIDI. It uses Web MIDI with SysEx, so it needs Chrome or Edge on a computer. The page is plain static files, with no build step, no dependencies and no server code.\n\nThe page reads the identity of the firmware on the unit first. Then the user chooses a firmware from a list of 24. The page hosts 21 of them, each as the unchanged release file of a project with an open licence. Before an install, it checks the size, the SHA-256 and the identity of the package. It writes only after the user confirms each line of a \"get ready\" list.\n\nBefore a switch, the page can save a snapshot of the whole unit (1 MiB) in the browser. A later switch back can put that snapshot on the unit again, with the presets in it. A helper from M-Flasher reads the flash, and the page compares the read with a CRC-32 that the unit computes. The page names a snapshot from the firmware in it: it compares a CRC-32 of the firmware files with its packages.\n\nThe helper only reads before a fresh install. The install goes through the normal update route, which can continue after a stop. Only \"put a snapshot back\" writes through the helper.\n\nA simulated FM-1 inside the page runs each step for the demo and for the 27 tests. A Mac tool in the same repository does the same switch in the Terminal, with the unit in download mode.\n\nThe page is live at brodymontag.com/fm1. One real FM-1 ran it so far, on 2026-12-07. The identify step passed on two firmwares. One switch with a snapshot passed, and the page put that snapshot back on the unit. No real unit tested a refused helper, a lost cable, or a start from the firmware of M-VAVE or from Baud Girl.\n\nThe repository is public under GPL-3.0-only. The project is not affiliated with M-VAVE.",
         "highlights": [
           "A static web page: no build step, no dependencies, no server code",
           "Web MIDI with SysEx, in Chrome or Edge on a computer",
@@ -1157,12 +1157,13 @@
           "A snapshot of the whole unit (1 MiB) stays in the browser",
           "A CRC-32 of the firmware files gives each snapshot its name",
           "The helper only reads before a fresh install",
-          "Measured: 26 of 26 tests pass on a simulated FM-1 (2026-12-07)",
+          "Measured: 27 of 27 tests pass on a simulated FM-1 (2026-12-07)",
           "A Mac tool does the same switch in download mode",
-          "No test on a real FM-1 yet",
+          "One real FM-1 ran it: identify, a switch with a snapshot, the snapshot back",
+          "Live at brodymontag.com/fm1",
           "GPL-3.0-only, in its own public repository"
         ],
-        "statusNote": "public, not tested on a real FM-1",
+        "statusNote": "live, one real FM-1 ran it",
         "updated": "2026-12-07"
       },
       {

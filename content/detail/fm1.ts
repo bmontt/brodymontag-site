@@ -1,12 +1,14 @@
 // fm1: the detail page below the card copy. STE (docs/portfolio-style-plan.md §4).
-// Facts checked 2026-12-07 against fm1-web@45588fa (public, bmontt/fm1-web, main):
-// README.md, tui.html, about.html, NOTICE, index.html (the footer note),
-// js/app.js (the flow, the name of a snapshot), js/snap.js (the helper, the
-// fingerprint), js/store.js, js/device.js (the package checks), js/sim.js,
-// tests/run.js and data/catalog.json (the counts of firmwares). The tests ran
-// again for this page on 2026-12-07 (deno 2.7.7): 26 passed, 0 failed. No test
-// ran on a real FM-1. brodymontag.com/fm1 is not live yet (the rewrites wait in
-// pull request 13), so the links go to GitHub Pages.
+// Facts checked 2026-12-07 against fm1-web@7fc2a11 (public, bmontt/fm1-web, main):
+// README.md (the section "Status" is the source for what ran on a real unit),
+// tui.html, about.html, NOTICE, index.html (the footer note), js/app.js (the
+// flow, the name of a snapshot, the first sheet), js/snap.js (the helper, the
+// fingerprint), js/ports.js (the names of MIDI ports), js/store.js, js/device.js
+// (the package checks), js/sim.js, tests/run.js and data/catalog.json (the
+// counts of firmwares). The tests ran again for this page on 2026-12-07
+// (deno 2.7.7): 27 passed, 0 failed. Each test runs on the simulated FM-1.
+// brodymontag.com/fm1 is live (two rewrites in next.config.ts), so the links
+// to the page go there.
 
 import type { DetailDoc } from "./types";
 
@@ -21,7 +23,7 @@ const doc: DetailDoc = {
         {
           id: "how",
           type: "prose",
-          text: "The page asks the browser for MIDI access with SysEx. It reads the identity of the firmware on the unit and finds that identity in its list. The flow has six steps: connect, identify, choose, get ready, install and check.",
+          text: "The page asks the browser for MIDI access with SysEx. It asks only MIDI ports with the name of an FM-1 firmware. It reads the identity of the firmware on the unit and finds that identity in its list. The flow has six steps: connect, identify, choose, get ready, install and check.",
         },
         {
           id: "how-2",
@@ -71,6 +73,19 @@ const doc: DetailDoc = {
       heading: "decisions",
       blocks: [
         {
+          id: "ports",
+          type: "decision",
+          title: "A MIDI port with the name of a firmware counts as an FM-1",
+          status: "accepted",
+          date: "2026-12-07",
+          context: "Both engines find a unit by the name of its MIDI port, and they never ask a port with a different name. Hortator, Clipper and Matryoshka give the unit their own name, so the engines do not see such a unit.",
+          decision: "js/ports.js shows such a port to the engines under a name that both accept. It changes the name only, and each message goes to the real port. If no unit answers, the first sheet lists the other MIDI ports, and the user can select one.",
+          cost: [
+            "Other MIDI gear keeps its name, so the page never asks it. A unit with a name that the page does not know needs one more step from the user.",
+            "The test for this view runs on the simulated FM-1.",
+          ],
+        },
+        {
           id: "fingerprint",
           type: "decision",
           title: "A snapshot gets its name from the firmware in it",
@@ -118,7 +133,7 @@ const doc: DetailDoc = {
           date: "2026-12-07",
           context: "The update engine comes from the web installer of X0X, a fork of Felucca, and it is GPL-3.0-only. The snapshot library from M-Flasher is MIT.",
           decision: "The page and the Mac tool are GPL-3.0-only, in a public repository of their own. The page is a static site on GitHub Pages. Its code stays out of the repository of this site.",
-          cost: ["This site needs two rewrites to show the page at brodymontag.com/fm1. That change waits in an open pull request."],
+          cost: ["This site needs two rewrites to show the page at brodymontag.com/fm1."],
         },
       ],
     },
@@ -130,13 +145,13 @@ const doc: DetailDoc = {
           type: "table",
           columns: ["figure", "kind", "value"],
           rows: [
-            ["tests that pass on the simulated FM-1, with no browser and no unit", "measured", "26 of 26"],
+            ["tests that pass on the simulated FM-1, with no browser and no unit", "measured", "27 of 27"],
             ["firmwares in the list", "measured", "24"],
             ["hosted firmwares, each with its own fingerprint", "measured", "21"],
             ["firmwares that share the identity FM-1_900", "measured", "6"],
-            ["tests on a real FM-1", "measured", "0"],
+            ["real FM-1 units that ran the page", "measured", "1"],
           ],
-          method: "deno run --allow-read tests/run.js at 45588fa, with deno 2.7.7. The unit in each test is js/sim.js, and no test opens a real MIDI port. The counts of firmwares come from data/catalog.json, and one test confirms the 21 different fingerprints.",
+          method: "deno run --allow-read tests/run.js at 7fc2a11, with deno 2.7.7. The unit in each test is js/sim.js, and no test opens a real MIDI port. The counts of firmwares come from data/catalog.json, and one test confirms the 21 different fingerprints. The real unit ran these steps by hand, in Chrome: identify, one switch with a snapshot, and the snapshot back.",
           asOf: "2026-12-07",
         },
       ],
@@ -149,7 +164,8 @@ const doc: DetailDoc = {
           type: "callout",
           kind: "limits",
           items: [
-            "No test ran on a real FM-1. The footer of the page says so.",
+            "One real FM-1 ran the page so far, a unit with the new flash chip. The footer of the page says so.",
+            "No real unit tested a refused helper, a lost cable, or a start from the firmware of M-VAVE or from Baud Girl.",
             "The page needs Chrome or Edge on a computer and a firmware that runs. It does not reach a unit in download mode, and it does not install a bootloader.",
             "Snapshots are experimental. They stay in one browser, and the browser can clear its storage.",
             "A firmware can refuse the helper. Then the page installs with no snapshot, and the unit can lose the presets of the old firmware.",
@@ -167,10 +183,11 @@ const doc: DetailDoc = {
           type: "callout",
           kind: "status",
           items: [
-            "Done by 2026-12-07: the page, the Mac tool, the simulated FM-1 and 26 tests, in a public repository.",
-            "Done: the page is public on GitHub Pages. Its footer says that no test ran on a real unit.",
-            "Next: a test on a real FM-1.",
-            "Next: the page at brodymontag.com/fm1. The pull request with the two rewrites is open.",
+            "Done by 2026-12-07: the page, the Mac tool, the simulated FM-1 and 27 tests, in a public repository.",
+            "Done: the page is live at brodymontag.com/fm1. GitHub Pages hosts its files.",
+            "Done 2026-12-07 on one real FM-1: the identify step passed on Melodee and on Clipper. One switch from Clipper to Felucca 1.8.4 passed, with a snapshot that got its name from its fingerprint.",
+            "Done 2026-12-07 on the same unit: \"put a snapshot back\" returned the unit to Clipper.",
+            "Not tested on a real unit: a refused helper, a lost cable, and a start from the firmware of M-VAVE or from Baud Girl.",
             "Known gap: after a reload, the page does not find a unit that still runs the helper.",
           ],
         },
@@ -183,11 +200,11 @@ const doc: DetailDoc = {
           id: "proof",
           type: "links",
           items: [
-            { label: "the page", href: "https://bmontt.github.io/fm1-web/" },
-            { label: "the demo on a simulated FM-1", href: "https://bmontt.github.io/fm1-web/?demo" },
-            { label: "the source at 45588fa", href: "https://github.com/bmontt/fm1-web/tree/45588fa11a5a182cbd7452dbbaabdaf0eea35dfa" },
-            { label: "the tests at 45588fa (tests/run.js)", href: "https://github.com/bmontt/fm1-web/blob/45588fa11a5a182cbd7452dbbaabdaf0eea35dfa/tests/run.js" },
-            { label: "sources and licences of the firmwares", href: "https://bmontt.github.io/fm1-web/about.html" },
+            { label: "the page", href: "https://www.brodymontag.com/fm1" },
+            { label: "the demo on a simulated FM-1", href: "https://www.brodymontag.com/fm1?demo" },
+            { label: "the source at 7fc2a11", href: "https://github.com/bmontt/fm1-web/tree/7fc2a11ea237598c23147e02695c843362c176a3" },
+            { label: "the tests at 7fc2a11 (tests/run.js)", href: "https://github.com/bmontt/fm1-web/blob/7fc2a11ea237598c23147e02695c843362c176a3/tests/run.js" },
+            { label: "sources and licences of the firmwares", href: "https://www.brodymontag.com/fm1/about.html" },
           ],
         },
       ],
