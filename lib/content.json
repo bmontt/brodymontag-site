@@ -168,8 +168,8 @@
         "details": [
           {
             "label": "latest",
-            "value": "PWR",
-            "href": "https://soundcloud.com/brodymontag/pwr"
+            "value": "No More",
+            "href": "https://soundcloud.com/brodymontag/nomore"
           }
         ]
       },
@@ -186,14 +186,14 @@
             "value": "MONTY US"
           },
           {
-            "label": "single",
-            "value": "PWR (oct 9, 2026)",
-            "href": "https://open.spotify.com/album/4vYn2Z0EOv9aaQAjFGoYhF"
+            "label": "ep",
+            "value": "No More (dec 5, 2026)",
+            "href": "https://open.spotify.com/album/0WVzeeotApWLIDDDWEQmEw"
           },
           {
             "label": "previous",
-            "value": "when a fire starts to burn (nov 2025)",
-            "href": "https://spotify.link/vVmdengZJXb"
+            "value": "PWR (oct 9, 2026)",
+            "href": "https://open.spotify.com/album/4vYn2Z0EOv9aaQAjFGoYhF"
           }
         ]
       },
@@ -763,27 +763,62 @@
       "caption": "Monty opening and closing for Ian Asher at Echostage, September 19, 2026 (film by John Narvell)"
     },
     "releases": {
-      "player": [
-        {
-          "id": "spotify",
-          "label": "spotify",
-          "href": "https://open.spotify.com/album/4vYn2Z0EOv9aaQAjFGoYhF",
-          "src": "https://open.spotify.com/embed/album/4vYn2Z0EOv9aaQAjFGoYhF?utm_source=generator&theme=0"
-        },
-        {
-          "id": "apple",
-          "label": "apple music",
-          "href": "https://music.apple.com/us/album/pwr/6820025126",
-          "src": "https://embed.music.apple.com/us/album/pwr/6820025126"
-        },
-        {
-          "id": "soundcloud",
-          "label": "soundcloud",
-          "href": "https://soundcloud.com/brodymontag/pwr",
-          "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/pwr&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
-        }
-      ],
       "items": [
+        {
+          "id": "no_more",
+          "title": "No More",
+          "date": "December 5, 2026",
+          "type": "ep",
+          "tags": [],
+          "links": [
+            {
+              "platform": "spotify",
+              "href": "https://open.spotify.com/album/0WVzeeotApWLIDDDWEQmEw"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/no-more-single/6840563266"
+            },
+            {
+              "platform": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/nomore"
+            }
+          ],
+          "tracks": [
+            {
+              "title": "No More",
+              "length": "3:40"
+            },
+            {
+              "title": "How Ya Feel",
+              "length": "3:53"
+            },
+            {
+              "title": "Tell Me",
+              "length": "6:52"
+            }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/0WVzeeotApWLIDDDWEQmEw",
+              "src": "https://open.spotify.com/embed/album/0WVzeeotApWLIDDDWEQmEw?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/no-more-single/6840563266",
+              "src": "https://embed.music.apple.com/us/album/no-more-single/6840563266"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/nomore",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/nomore&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
+            }
+          ]
+        },
         {
           "id": "pwr",
           "title": "PWR",
@@ -803,6 +838,26 @@
               "platform": "soundcloud",
               "href": "https://soundcloud.com/brodymontag/pwr"
             }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/4vYn2Z0EOv9aaQAjFGoYhF",
+              "src": "https://open.spotify.com/embed/album/4vYn2Z0EOv9aaQAjFGoYhF?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/pwr/6820025126",
+              "src": "https://embed.music.apple.com/us/album/pwr/6820025126"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/pwr",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/pwr&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
+            }
           ]
         },
         {
@@ -817,18 +872,42 @@
           "links": [
             {
               "platform": "spotify",
-              "href": "https://spotify.link/vVmdengZJXb"
+              "href": "https://open.spotify.com/album/07PRvBn3CZOwpx2UBq2yoL"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/when-a-fire-starts-to-burn-single/1855309038"
             },
             {
               "platform": "soundcloud",
-              "href": "https://soundcloud.com/brodymontag"
+              "href": "https://soundcloud.com/brodymontag/whenafirestartstoburn"
             },
             {
               "platform": "all platforms",
               "href": "https://ffm.to/whenafirestartstoburn"
             }
           ],
-          "description": "an original take on the Eric Thomas sample that Disclosure used in 'When a Fire Starts to Burn' (2013), built for the tech house floor."
+          "description": "an original take on the Eric Thomas sample that Disclosure used in 'When a Fire Starts to Burn' (2013), built for the tech house floor.",
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/07PRvBn3CZOwpx2UBq2yoL",
+              "src": "https://open.spotify.com/embed/album/07PRvBn3CZOwpx2UBq2yoL?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/when-a-fire-starts-to-burn-single/1855309038",
+              "src": "https://embed.music.apple.com/us/album/when-a-fire-starts-to-burn-single/1855309038"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/whenafirestartstoburn",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/whenafirestartstoburn&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
+            }
+          ]
         },
         {
           "id": "fading_away",
@@ -840,6 +919,34 @@
             {
               "platform": "spotify",
               "href": "https://open.spotify.com/album/3VRX6FWF3I5IragpSNzv7R"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/fading-away-single/1846291446"
+            },
+            {
+              "platform": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/fading-away"
+            }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/3VRX6FWF3I5IragpSNzv7R",
+              "src": "https://open.spotify.com/embed/album/3VRX6FWF3I5IragpSNzv7R?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/fading-away-single/1846291446",
+              "src": "https://embed.music.apple.com/us/album/fading-away-single/1846291446"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/fading-away",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/fading-away&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
             }
           ]
         },
@@ -853,6 +960,34 @@
             {
               "platform": "spotify",
               "href": "https://open.spotify.com/album/4fiFAmalaRSwV634VQNi5N"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/wtf-single/1795928330"
+            },
+            {
+              "platform": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/wtf"
+            }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/4fiFAmalaRSwV634VQNi5N",
+              "src": "https://open.spotify.com/embed/album/4fiFAmalaRSwV634VQNi5N?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/wtf-single/1795928330",
+              "src": "https://embed.music.apple.com/us/album/wtf-single/1795928330"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/wtf",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/wtf&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
             }
           ]
         },
@@ -866,6 +1001,34 @@
             {
               "platform": "spotify",
               "href": "https://open.spotify.com/album/1ZFzU3n3ZC2FjPiH5QlZQX"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/memphis-single/1738401302"
+            },
+            {
+              "platform": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/memphis"
+            }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/1ZFzU3n3ZC2FjPiH5QlZQX",
+              "src": "https://open.spotify.com/embed/album/1ZFzU3n3ZC2FjPiH5QlZQX?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/memphis-single/1738401302",
+              "src": "https://embed.music.apple.com/us/album/memphis-single/1738401302"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/memphis",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/memphis&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
             }
           ]
         }
