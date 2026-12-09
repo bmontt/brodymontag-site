@@ -83,7 +83,8 @@ export function machineText(): string {
   push(`  supported: ${c.music.shows.supportedArtists.map((a) => a.name).join(", ")}`);
   push("", "## music / releases");
   for (const r of releases) {
-    push(`- ${r.title} · ${r.type} · ${r.date}  [${r.tags.join(" · ")}]`);
+    push(`- ${r.title} · ${r.type} · ${r.date}${r.tags.length ? `  [${r.tags.join(" · ")}]` : ""}`);
+    if (r.tracks) push(`  tracks: ${r.tracks.map((t, i) => `${i + 1}. ${t.title}${t.length ? ` (${t.length})` : ""}`).join(" · ")}`);
     for (const l of r.links) push(`  ${l.platform}: ${l.href}`);
   }
   push("", "## music / collective");
