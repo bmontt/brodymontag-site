@@ -47,5 +47,11 @@
     "github": "bmontt/fm1-drum",
     "ref": "origin/main",
     "visibility": "public"
+  },
+  "cam-across": {
+    "path": "/Users/brodymontag/Documents/Coding/cam-across",
+    "github": "bmontt/cam-across",
+    "ref": "origin/main",
+    "visibility": "public"
   }
 }

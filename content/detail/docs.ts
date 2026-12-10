@@ -6,6 +6,7 @@
 import type { DetailDoc } from "./types";
 import agentForge from "./agent-forge";
 import brodymontagCom from "./brodymontag-com";
+import camAcross from "./cam-across";
 import fiserv from "./fiserv";
 import fm1 from "./fm1";
 import fm1Drum from "./fm1-drum";
@@ -21,5 +22,5 @@ import venture from "./venture";
 
 export const DOCS: DetailDoc[] = [
   brodymontagCom, prism, venture, superset, realmbot, kicker, agentForge, glitchcam, fm1, fm1Drum,
-  peakFinding, fiserv, pirl, galago,
+  camAcross, peakFinding, fiserv, pirl, galago,
 ];
