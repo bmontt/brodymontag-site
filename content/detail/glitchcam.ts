@@ -1,17 +1,19 @@
 // GLITCHCAM: the detail page below the card copy. STE (docs/portfolio-style-plan.md §4).
-// Facts checked 2026-11-18 against glitchcam@9f4dedd (private): README.md,
-// CHANGELOG.md, docs/DISTRIBUTION.md, Sources/GlitchCamCore/ (Renderer.swift for
-// the AUTO director, MotionAnalyzer.swift, AudioReactor.swift, AppDelegate.swift
-// for the pop-up windows, PluginBridge.swift, License.swift, SelfTest.swift) and
-// vst3/smoketest.cpp. The results table counts the checks in the two test
-// sources. The tests were not run again for this page.
+// Facts checked 2026-12-09 against glitchcam@a9703e8 (private; the first version of this
+// page used 9f4dedd): README.md, CHANGELOG.md, docs/DISTRIBUTION.md, .github/workflows/check.yml,
+// Sources/GlitchCamCore/ (Renderer.swift for the AUTO director, MotionAnalyzer.swift,
+// AudioReactor.swift, AppDelegate.swift for the pop-up windows, FeedWindow.swift,
+// CameraSource.swift for the camera messages, PluginBridge.swift, License.swift,
+// SelfTest.swift, Bench.swift) and vst3/smoketest.cpp. The results tables come from runs on
+// 2026-12-09 of `GlitchCam --selftest`, `./vst3/build.sh test` and `GlitchCam --bench` on the
+// release build of a9703e8. The two GitHub runs of the check workflow are from `gh run list`.
 
 import type { DetailDoc } from "./types";
 
 const doc: DetailDoc = {
   key: "glitchcam",
   kind: "project",
-  updated: "2026-11-18",
+  updated: "2026-12-09",
   sections: [
     {
       heading: "how it works",
@@ -40,6 +42,16 @@ const doc: DetailDoc = {
           id: "how-5",
           type: "prose",
           text: "The control panel is the same in the app and in the plugin window of the DAW. All 21 settings are plugin parameters. The DAW can automate them, and it stores them in its presets and its projects.",
+        },
+        {
+          id: "how-6",
+          type: "prose",
+          text: "The main window draws 60 frames each second. A pop-up window draws 30, the rate of the camera, with two datamosh steps in each frame. A window that nothing shows does not draw. The face search runs only while pop-up windows can open.",
+        },
+        {
+          id: "how-7",
+          type: "prose",
+          text: "If the camera does not work, the panel shows one line and the camera window shows a message. The cases are: access refused, access restricted, no camera and a camera with no picture. For refused access, a button opens the camera settings. The message goes away when frames arrive.",
         },
         {
           id: "flow",
@@ -105,6 +117,16 @@ const doc: DetailDoc = {
           cost: ["Movement of a large part of the picture counts as a camera bump and opens no window. Two arms near the lens can reach that limit."],
         },
         {
+          id: "rate",
+          type: "decision",
+          title: "Pop-up windows draw at the rate of the camera",
+          status: "accepted",
+          date: "2026-11-18",
+          context: "Each window runs the full shader, so the cost grows with the number of windows. The camera gives 30 frames each second.",
+          decision: "A pop-up window draws 30 frames each second, with two datamosh steps in each frame. The main window draws 60.",
+          cost: ["A pop-up window moves at 30 frames each second. The two steps only approximate the smear of a 60 fps window. The self-test shows the size of the difference."],
+        },
+        {
           id: "plugin",
           type: "decision",
           title: "A plugin that takes the beat from its own track",
@@ -137,14 +159,28 @@ const doc: DetailDoc = {
           type: "table",
           columns: ["figure", "kind", "value"],
           rows: [
-            ["self-test: kick detection at 120 BPM, at full level and at 12% level", "measured", "2 checks"],
-            ["self-test: drop detection after a 4 second breakdown", "measured", "1 check"],
+            ["self-test: kick detection at 120 BPM (full level and 12% level) and drop detection after a 4 second breakdown", "measured", "3 checks"],
             ["self-test: modes that must draw a picture (five effects, the clean camera, AUTO)", "measured", "7 checks"],
             ["self-test: recorded license answers", "measured", "7 checks"],
+            ["self-test: saved settings of the app (3 checks) and camera messages (1 check)", "measured", "4 checks"],
+            ["self-test: smear of a pop-up window against a 60 fps window", "measured", "1 check"],
             ["plugin smoke test: load, audio, parameters, state, editor view", "measured", "19 checks"],
           ],
-          method: "a count of the checks in SelfTest.swift and vst3/smoketest.cpp at 9f4dedd. Each figure is a number of checks, not a pass result. The self-test uses synthetic frames and synthetic kick signals, with no camera, no microphone and no network. The smoke test loads the built plugin as a host does and sends 375 audio blocks through it.",
-          asOf: "2026-11-18",
+          method: "a run of GlitchCam --selftest and of ./vst3/build.sh test on 2026-12-09 at a9703e8: 22 self-test checks and 19 smoke test checks, all ok. Each figure is a number of checks. The self-test uses synthetic frames, synthetic kick signals and recorded license answers, with no camera, no microphone and no network. The smoke test loads the built plugin as a host does and sends 375 audio blocks through it. The GitHub check workflow runs both tests on a push to main that changes code. Its two runs, for 49a4239 and a9703e8, ended with success.",
+          asOf: "2026-12-09",
+        },
+        {
+          id: "bench",
+          type: "table",
+          columns: ["figure", "kind", "value"],
+          rows: [
+            ["1 main window and 18 pop-up windows: CPU time for each 60 Hz tick", "measured", "0.99 to 1.02 ms (about 6% of one core)"],
+            ["1 main window and 18 pop-up windows: GPU time for each 60 Hz tick", "measured", "2.5 to 2.9 ms"],
+            ["1 main window only: CPU time and GPU time for each tick", "measured", "0.12 to 0.14 ms and 0.13 to 0.24 ms"],
+            ["pop-up smear against a 60 fps window, mean difference", "measured", "0.71 of 255 (5.11 with one step)"],
+          ],
+          method: "GlitchCam --bench, three runs on 2026-12-09, release build of a9703e8, Apple M4 Pro, macOS 26.6.2, on battery power. AUTO mode, synthetic 1280 by 720 camera frames at 30 fps, windows of 800 by 450 px. CPU time is the time of the whole process. GPU time is the sum of the GPU times of the draw commands. Each row runs 600 display ticks at 60 Hz. The smear figure comes from the self-test. I did not run an earlier build, so the table has no before and after comparison.",
+          asOf: "2026-12-09",
         },
       ],
     },
@@ -162,6 +198,8 @@ const doc: DetailDoc = {
             "There is no Windows version and no Audio Unit.",
             "The plugin needs a host that permits camera access to plugins. FL Studio 2025 and Ableton Live 12 declare it.",
             "The movement cues come from frame differences. A change of camera exposure looks like movement.",
+            "The benchmark uses synthetic frames. It shows the cost of the draws, not a full session with a camera and a DAW.",
+            "The self-test checks the length and the layout of the four camera messages. It does not test the camera access states.",
           ],
         },
       ],
@@ -176,7 +214,9 @@ const doc: DetailDoc = {
           items: [
             "Done by 2026-11-18: the app and the VST3 plugin for macOS 14 or later, on Apple Silicon and Intel.",
             "Done: five effect layers, the AUTO director, kick and drop detection, pop-up windows, face priority, presets and 21 plugin parameters.",
+            "Done 2026-11-18: camera messages, pop-up windows at 30 fps, saved settings in the standalone app, VoiceOver names and values and a diagnostics file.",
             "Done: one release script makes a disk image, an installer wizard package and zips with a double-click installer.",
+            "Done: a GitHub check builds the app and the plugin and runs both tests.",
             "A friends beta build is out for feedback. It is the full version until 2027-01-16, then the demo.",
             "Next: an Apple Developer ID for the signature and the notarization, and the shop account that turns on the license keys.",
             "The version is 0.1.0, not released. The source repository is private.",
@@ -190,7 +230,10 @@ const doc: DetailDoc = {
         {
           id: "proof",
           type: "links",
-          items: [{ label: "the product page", href: "https://www.brodymontag.com/glitchcam" }],
+          items: [
+            { label: "the product page", href: "https://www.brodymontag.com/glitchcam" },
+            { label: "the user guide", href: "https://www.brodymontag.com/glitchcam/guide" },
+          ],
         },
       ],
     },
