@@ -1270,6 +1270,35 @@
         "updated": "2026-10-19"
       },
       {
+        "id": "selecta",
+        "slug": "selecta",
+        "name": "Selecta",
+        "status": "active",
+        "statusSince": "2026-10-26",
+        "date": "October 2026",
+        "githubUrl": null,
+        "tags": [
+          "Python",
+          "Claude Code",
+          "Telegram"
+        ],
+        "description": "A director agent for my Claude Code work, which I talk to on Telegram. The model only proposes. Code owns each gate.",
+        "longDescription": "Selecta writes briefs for Claude Code workers, starts each worker in its own git worktree and checks the result. It asks me on Telegram before each step that is not routine.\n\nThe model only proposes actions. Code decides which actions ask me, which only tell me and which it drops. Code also owns the pause and stop commands and the approvals.\n\nIn Cycle 1, each action that changes something asks me first. More freedom comes only in Cycle 2, after 30 clean live decisions in a row.\n\nWhen Claude cannot answer, for example at a usage limit or after a failed login, the director stops. It keeps the queued events and tells me once, with the cause.\n\nSince 2026-12-08, Selecta works only on loose ends: work that I left open in my repositories. I approve each loose end with one tap. Push, merge, deploy and delete stay with me.\n\nThe repository is private, and this page shows no code and no setup.",
+        "highlights": [
+          "A director agent on Telegram for my Claude Code work",
+          "Code, not the model, decides what asks me, what tells me and what it drops",
+          "Each worker runs in its own git worktree",
+          "Cycle 1: each action that changes something asks me first",
+          "The director stops and tells me once when Claude cannot answer",
+          "Since 2026-12-08: loose ends only, one approval for each",
+          "Push, merge, deploy and delete stay with me",
+          "Measured: 1,588 of 1,588 tests pass (pytest at af8f618, 2026-12-09)",
+          "Live since 2026-10-26, in a private repository"
+        ],
+        "statusNote": "live, private",
+        "updated": "2026-12-09"
+      },
+      {
         "id": "glitchcam",
         "slug": "glitchcam",
         "name": "GLITCHCAM",
