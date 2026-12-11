@@ -1401,6 +1401,41 @@
         "updated": "2026-12-09"
       },
       {
+        "id": "cam-across",
+        "slug": "cam-across",
+        "name": "Cam Across",
+        "status": "active",
+        "statusSince": "2026-12-01",
+        "date": "December 2026",
+        "githubUrl": "https://github.com/bmontt/cam-across",
+        "tags": [
+          "JavaScript",
+          "Node.js",
+          "Web Crypto",
+          "Vercel Functions",
+          "Upstash Redis"
+        ],
+        "description": "A daily 5x5 crossword that I made as a gift. A build script made 365 puzzles, from 2026-12-25 to 2027-12-24, and each build makes them again and compares them byte for byte.",
+        "longDescription": "Cam Across is a daily 5x5 crossword. I made it as a gift. The site has three HTML pages, no framework and no dependencies in package.json. A build script made 365 puzzles, one for each day from 2026-12-25 to 2027-12-24. The browser only reads the puzzle files.\n\nThe build makes each puzzle from its date. The date seeds a random number generator, so the same date always gives the same puzzle. A script fails the build if the generator code uses Math.random or the clock. Each search stops at a count of nodes, not at a time.\n\nFor each date, the build makes 64 candidates. Each candidate has a fill budget of 4,000 nodes. Quality gates remove weak candidates, and the build keeps the hardest one that passes. A puzzle also depends on the puzzles before it, because an answer does not come back within 120 days.\n\nThe command npm run build makes all 365 puzzles again and compares them with the files, byte for byte. GitHub CI runs this command on a second machine. Each date has a colour palette and a scene. There are 38 palettes, and the tests check the contrast of each palette in a light and a dark theme.\n\nSign-in with Google is optional. It saves the progress of a person on the server, so the progress follows the person to other devices. One function merges two progress documents, and the browser and the server use the same file. The order of the merges does not change the result. The tests check this with seeded random documents.\n\nThe site is live at camacross.dev. Future dates are locked until their day. No person tested a real Google sign-in yet. The repository is public.",
+        "highlights": [
+          "A static site: three HTML pages, no framework, no dependencies in package.json",
+          "365 puzzles, from 2026-12-25 to 2027-12-24, one for each day",
+          "The same date always gives the same puzzle, because the date seeds the generator",
+          "A script fails the build if the generator uses Math.random or the clock",
+          "64 candidates for each date, with a fill budget of 4,000 nodes for each candidate",
+          "10 grid patterns, with black squares only in the corners",
+          "Measured: npm run build made all 365 puzzles again, and they matched byte for byte (2026-12-09)",
+          "Measured: 266 of 266 tests pass (2026-12-09)",
+          "38 palettes with a scene for each, and a contrast check for each palette in the tests",
+          "Optional Google sign-in saves progress on the server, and the merge does not depend on order",
+          "Reported: GitHub CI passed at the latest commit (2026-12-02)",
+          "No person tested a real Google sign-in yet",
+          "Live at camacross.dev, in a public repository"
+        ],
+        "statusNote": "live, first puzzle on 2026-12-25",
+        "updated": "2026-12-09"
+      },
+      {
         "id": "peak_finding",
         "slug": "peak-finding-toolbox",
         "name": "Peak_Finding_Toolbox",

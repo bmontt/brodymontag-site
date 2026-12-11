@@ -321,5 +321,47 @@
     "pushed": true,
     "sha256": "5d716f91d9249754f8f3930197eb77dcf78a67ec42b858e9e02a8bda56a3fea6",
     "code": "#define FMAP_IN(a, n, lo, hi) ((uint32_t)(a) >= (lo) && (uint32_t)(a) <= (hi) && (uint32_t)(n) <= (hi) - (uint32_t)(a))\n#define FMAP_STORE_OK(a, n) (FMAP_IN(a, n, FMAP_OBJ_LO, FMAP_OBJ_HI) || FMAP_IN(a, n, FMAP_OBJ2_LO, FMAP_OBJ2_HI) || \\\n                             FMAP_IN(a, n, FMAP_SET_LO, FMAP_SET_HI))\n#define FMAP_SAMPLE_OK(a, n) (FMAP_IN(a, n, FMAP_SLOT_LO, FMAP_SLOT_HI) || FMAP_IN(a, n, FMAP_SLOTR_LO, FMAP_SLOTR_HI))\n#define FMAP_WRITE_OK(a, n) (FMAP_STORE_OK(a, n) || FMAP_SAMPLE_OK(a, n))"
+  },
+  "cam-across/select-candidate": {
+    "source": {
+      "repo": "cam-across",
+      "path": "scripts/lib/puzzle.js",
+      "lines": [
+        84,
+        102
+      ],
+      "commit": "d785e7e13c14cc51a47a18845f2da26a0672462c"
+    },
+    "pushed": true,
+    "sha256": "cda58e0094196a7b56576a3daaaf4ff4d2963559f1fe03a3171514fbcb2af506",
+    "code": "/**\n * The best candidate of a date's batch: the highest difficulty score; ties go to the candidate\n * with more on-flavour entries, then to the lower candidate number.\n * @param {object} plan from planFor\n * @param {object} bank a loaded bank\n * @param {History} [history] what the earlier puzzles rule out\n * @returns {{ best: object | null, passed: number }} `passed` = candidates that passed the gates\n */\nexport function selectCandidate(plan, bank, history = NO_HISTORY) {\n  let best = null;\n  let passed = 0;\n  for (let candidate = 0; candidate < BATCH; candidate++) {\n    const c = buildCandidate(plan, bank, candidate, history);\n    if (!c) continue;\n    passed++;\n    if (!best || c.score > best.score || (c.score === best.score && c.onFlavor > best.onFlavor)) best = c;\n  }\n  return { best, passed };\n}"
+  },
+  "cam-across/lint-random": {
+    "source": {
+      "repo": "cam-across",
+      "path": "scripts/lint-random.js",
+      "lines": [
+        6,
+        14
+      ],
+      "commit": "d785e7e13c14cc51a47a18845f2da26a0672462c"
+    },
+    "pushed": true,
+    "sha256": "832bc10b1888d2e3cbc0f59f353bc32780d3e414a2089d2653866e981cc5cbde",
+    "code": "const banned = [/Math\\.random/, /Date\\.now/, /new Date\\(\\s*\\)/, /performance\\.now/, /crypto\\.getRandomValues/, /randomUUID/];\nconst files = [path.join(ROOT, 'scripts', 'generate.js'), ...readdirSync(path.join(ROOT, 'scripts', 'lib')).map((f) => path.join(ROOT, 'scripts', 'lib', f))];\nlet bad = 0;\nfor (const file of files) {\n  readFileSync(file, 'utf8').split('\\n').forEach((line, i) => {\n    const code = line.replace(/\\/\\/.*$/, '');\n    for (const re of banned) if (re.test(code)) { console.error(`${path.relative(ROOT, file)}:${i + 1} uses ${re.source}`); bad++; }\n  });\n}"
+  },
+  "cam-across/merge-order": {
+    "source": {
+      "repo": "cam-across",
+      "path": "public/js/sync.js",
+      "lines": [
+        86,
+        109
+      ],
+      "commit": "d785e7e13c14cc51a47a18845f2da26a0672462c"
+    },
+    "pushed": true,
+    "sha256": "580c756c8cd8e21f015eac2ce101405e9c6c19ea9e2b58a95125b0e2bb5df204",
+    "code": "/**\n * A solved state beats an unsolved one. Two solved states: the quicker. Two unsolved states: the\n * later change, then the longer time. Whole states only, so letters are never mixed.\n */\nfunction stateOrder(a, b) {\n  if (a.solved !== b.solved) return a.solved ? -1 : 1;\n  if (a.solved) return a.secs - b.secs || tie(a, b);\n  return b.updated - a.updated || b.secs - a.secs || tie(a, b);\n}\n\n/** The earlier solve; on one day the helped solve (so help is never forgotten), then the quicker one. */\nfunction solveOrder(a, b) {\n  if (a.on !== b.on) return a.on < b.on ? -1 : 1;\n  if (a.clean !== b.clean) return a.clean ? 1 : -1;\n  return a.secs - b.secs || tie(a, b);\n}\n\nfunction union(a, b, order) {\n  const out = {};\n  for (const date of [...new Set([...Object.keys(a), ...Object.keys(b)])].sort()) {\n    out[date] = !a[date] ? b[date] : !b[date] ? a[date] : order(a[date], b[date]) <= 0 ? a[date] : b[date];\n  }\n  return out;\n}"
   }
 }
