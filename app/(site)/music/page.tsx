@@ -7,6 +7,7 @@ import Image from "next/image";
 import EntryCard from "@/components/journey/entry-card";
 import CollectiveCard from "@/components/cards/collective-card";
 import ReleasePlayer from "@/components/release-player";
+import { releases } from "@/lib/releases-data";
 import { SectionLabel, SiteFooter, logoHeight, type SupportedArtist } from "@/components/journey/section-bits";
 import { getChapter } from "@/lib/chapters";
 import NextSection from "@/components/journey/next-section";
@@ -109,10 +110,10 @@ export default function MusicPage() {
               </div>
             </div>
 
-            {/* the latest release, as a player: one platform at a time */}
-            <div data-reveal>
+            {/* the newest release leads, as a player: one platform at a time; every earlier release loads into the same player */}
+            <div id="releases" data-reveal className="scroll-mt-24">
               <SectionLabel>releases</SectionLabel>
-              <ReleasePlayer sources={content.music.releases.player} />
+              <ReleasePlayer releases={releases} />
             </div>
 
             <div data-reveal>

@@ -41,5 +41,11 @@
     "github": "bmontt/Peak_Finding_Toolbox",
     "ref": "origin/main",
     "visibility": "public"
+  },
+  "fm1-drum": {
+    "path": "/Users/brodymontag/Documents/Coding/fm1-drum",
+    "github": "bmontt/fm1-drum",
+    "ref": "origin/main",
+    "visibility": "public"
   }
 }

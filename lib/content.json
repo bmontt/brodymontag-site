@@ -168,8 +168,8 @@
         "details": [
           {
             "label": "latest",
-            "value": "PWR",
-            "href": "https://soundcloud.com/brodymontag/pwr"
+            "value": "No More",
+            "href": "https://soundcloud.com/brodymontag/nomore"
           }
         ]
       },
@@ -186,14 +186,14 @@
             "value": "MONTY US"
           },
           {
-            "label": "single",
-            "value": "PWR (oct 9, 2026)",
-            "href": "https://open.spotify.com/album/4vYn2Z0EOv9aaQAjFGoYhF"
+            "label": "ep",
+            "value": "No More (dec 5, 2026)",
+            "href": "https://open.spotify.com/album/0WVzeeotApWLIDDDWEQmEw"
           },
           {
             "label": "previous",
-            "value": "when a fire starts to burn (nov 2025)",
-            "href": "https://spotify.link/vVmdengZJXb"
+            "value": "PWR (oct 9, 2026)",
+            "href": "https://open.spotify.com/album/4vYn2Z0EOv9aaQAjFGoYhF"
           }
         ]
       },
@@ -763,27 +763,62 @@
       "caption": "Monty opening and closing for Ian Asher at Echostage, September 19, 2026 (film by John Narvell)"
     },
     "releases": {
-      "player": [
-        {
-          "id": "spotify",
-          "label": "spotify",
-          "href": "https://open.spotify.com/album/4vYn2Z0EOv9aaQAjFGoYhF",
-          "src": "https://open.spotify.com/embed/album/4vYn2Z0EOv9aaQAjFGoYhF?utm_source=generator&theme=0"
-        },
-        {
-          "id": "apple",
-          "label": "apple music",
-          "href": "https://music.apple.com/us/album/pwr/6820025126",
-          "src": "https://embed.music.apple.com/us/album/pwr/6820025126"
-        },
-        {
-          "id": "soundcloud",
-          "label": "soundcloud",
-          "href": "https://soundcloud.com/brodymontag/pwr",
-          "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/pwr&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
-        }
-      ],
       "items": [
+        {
+          "id": "no_more",
+          "title": "No More",
+          "date": "December 5, 2026",
+          "type": "ep",
+          "tags": [],
+          "links": [
+            {
+              "platform": "spotify",
+              "href": "https://open.spotify.com/album/0WVzeeotApWLIDDDWEQmEw"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/no-more-single/6840563266"
+            },
+            {
+              "platform": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/nomore"
+            }
+          ],
+          "tracks": [
+            {
+              "title": "No More",
+              "length": "3:40"
+            },
+            {
+              "title": "How Ya Feel",
+              "length": "3:53"
+            },
+            {
+              "title": "Tell Me",
+              "length": "6:52"
+            }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/0WVzeeotApWLIDDDWEQmEw",
+              "src": "https://open.spotify.com/embed/album/0WVzeeotApWLIDDDWEQmEw?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/no-more-single/6840563266",
+              "src": "https://embed.music.apple.com/us/album/no-more-single/6840563266"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/nomore",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/nomore&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
+            }
+          ]
+        },
         {
           "id": "pwr",
           "title": "PWR",
@@ -803,6 +838,26 @@
               "platform": "soundcloud",
               "href": "https://soundcloud.com/brodymontag/pwr"
             }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/4vYn2Z0EOv9aaQAjFGoYhF",
+              "src": "https://open.spotify.com/embed/album/4vYn2Z0EOv9aaQAjFGoYhF?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/pwr/6820025126",
+              "src": "https://embed.music.apple.com/us/album/pwr/6820025126"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/pwr",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/pwr&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
+            }
           ]
         },
         {
@@ -817,18 +872,42 @@
           "links": [
             {
               "platform": "spotify",
-              "href": "https://spotify.link/vVmdengZJXb"
+              "href": "https://open.spotify.com/album/07PRvBn3CZOwpx2UBq2yoL"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/when-a-fire-starts-to-burn-single/1855309038"
             },
             {
               "platform": "soundcloud",
-              "href": "https://soundcloud.com/brodymontag"
+              "href": "https://soundcloud.com/brodymontag/whenafirestartstoburn"
             },
             {
               "platform": "all platforms",
               "href": "https://ffm.to/whenafirestartstoburn"
             }
           ],
-          "description": "an original take on the Eric Thomas sample that Disclosure used in 'When a Fire Starts to Burn' (2013), built for the tech house floor."
+          "description": "an original take on the Eric Thomas sample that Disclosure used in 'When a Fire Starts to Burn' (2013), built for the tech house floor.",
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/07PRvBn3CZOwpx2UBq2yoL",
+              "src": "https://open.spotify.com/embed/album/07PRvBn3CZOwpx2UBq2yoL?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/when-a-fire-starts-to-burn-single/1855309038",
+              "src": "https://embed.music.apple.com/us/album/when-a-fire-starts-to-burn-single/1855309038"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/whenafirestartstoburn",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/whenafirestartstoburn&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
+            }
+          ]
         },
         {
           "id": "fading_away",
@@ -840,6 +919,34 @@
             {
               "platform": "spotify",
               "href": "https://open.spotify.com/album/3VRX6FWF3I5IragpSNzv7R"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/fading-away-single/1846291446"
+            },
+            {
+              "platform": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/fading-away"
+            }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/3VRX6FWF3I5IragpSNzv7R",
+              "src": "https://open.spotify.com/embed/album/3VRX6FWF3I5IragpSNzv7R?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/fading-away-single/1846291446",
+              "src": "https://embed.music.apple.com/us/album/fading-away-single/1846291446"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/fading-away",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/fading-away&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
             }
           ]
         },
@@ -853,6 +960,34 @@
             {
               "platform": "spotify",
               "href": "https://open.spotify.com/album/4fiFAmalaRSwV634VQNi5N"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/wtf-single/1795928330"
+            },
+            {
+              "platform": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/wtf"
+            }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/4fiFAmalaRSwV634VQNi5N",
+              "src": "https://open.spotify.com/embed/album/4fiFAmalaRSwV634VQNi5N?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/wtf-single/1795928330",
+              "src": "https://embed.music.apple.com/us/album/wtf-single/1795928330"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/wtf",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/wtf&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
             }
           ]
         },
@@ -866,6 +1001,34 @@
             {
               "platform": "spotify",
               "href": "https://open.spotify.com/album/1ZFzU3n3ZC2FjPiH5QlZQX"
+            },
+            {
+              "platform": "apple music",
+              "href": "https://music.apple.com/us/album/memphis-single/1738401302"
+            },
+            {
+              "platform": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/memphis"
+            }
+          ],
+          "player": [
+            {
+              "id": "spotify",
+              "label": "spotify",
+              "href": "https://open.spotify.com/album/1ZFzU3n3ZC2FjPiH5QlZQX",
+              "src": "https://open.spotify.com/embed/album/1ZFzU3n3ZC2FjPiH5QlZQX?utm_source=generator&theme=0"
+            },
+            {
+              "id": "apple",
+              "label": "apple music",
+              "href": "https://music.apple.com/us/album/memphis-single/1738401302",
+              "src": "https://embed.music.apple.com/us/album/memphis-single/1738401302"
+            },
+            {
+              "id": "soundcloud",
+              "label": "soundcloud",
+              "href": "https://soundcloud.com/brodymontag/memphis",
+              "src": "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/brodymontag/memphis&color=%239b8cf2&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
             }
           ]
         }
@@ -1007,20 +1170,24 @@
           "decision models",
           "evals"
         ],
-        "description": "A bot harness for a private game server, built for TypeSafe AI's Jev decision model. Jev access did not come, so every test used stand-in models.",
-        "longDescription": "realmbot tests how little control a decision model can have and still help. The model picks only a tactical mode. Deterministic code owns safety, movement and every required protocol reply.\n\nEach model call falls back to a heuristic policy on a timeout, low confidence or an outage. An action gate guards risky game actions, and a governor limits the rate and cost of model calls.\n\nI built it for Jev's API, but access did not come. The tests used stand-ins: the heuristic, a local Qwen3-4B, a test double and a small tabular model. A 60-minute soak ran 17,997 ticks with no disconnect.\n\nThe game server is a local open-source server that I run. The project has no anti-detection code of any kind.",
+        "description": "A bot harness for a private game server, built for TypeSafe AI's Jev decision model. Jev access did not come, so tests use stand-in models, and a supervisor restarts the bot after a fault.",
+        "longDescription": "realmbot tests how little control a decision model can have and still help. The model picks only a tactical mode. Deterministic code owns safety, movement and every required protocol reply.\n\nEach model call falls back to a heuristic policy on a timeout, low confidence or an outage. An action gate guards risky game actions, and a governor limits the rate and cost of model calls.\n\nI built it for Jev's API, but access did not come. The tests used stand-ins: the heuristic, a local Qwen3-4B, a test double and a small tabular model. Since 2026-10-20, they also use the open Kev models behind the same client code. On ten seed scenarios, Kev-0.8B matches the expected answer twice and the heuristic eight times, so the heuristic keeps control. A 60-minute soak ran 17,997 ticks with no disconnect.\n\nLater work added a supervisor that makes a new connection for each login and picks the next step by failure class. It retries after a wait, probes the login, makes a new character after a death, or parks when the retry limit is reached. In a 4-hour soak, the bot recovered from all five injected faults in the first three hours. The laptop then slept, so that run is not valid as a whole.\n\nThe game server is a local open-source server that I run. The project has no anti-detection code of any kind.",
         "highlights": [
           "The model picks only a tactical mode",
           "Heuristic fallback on a timeout, low confidence or an outage",
           "An action gate, and a rate and cost governor",
+          "A supervisor restarts the bot after a drop, a death or a silent connection, and parks at its retry limit",
           "Measured: danger threshold tuned from 0.55 to 0.30 (stand-in model)",
           "Measured: 60-minute soak, 17,997 ticks, 0 disconnects",
+          "Measured: soak S2 recovered 5 of 5 injected faults in 0 to 60.1 s (2026-10-22, run not valid as a whole)",
+          "Measured: Kev-0.8B matches 2 of 10 seed scenarios, the heuristic 8 of 10 (2026-10-20)",
+          "Measured: 3,274 tests pass, 3 skipped, 1 expected failure (2026-12-09)",
           "Local open-source server. No anti-detection code."
         ],
         "icon": "/icons/realm.webp",
-        "statusSince": "2026-10-01",
+        "statusSince": "2026-10-22",
         "statusNote": "model access not granted",
-        "updated": "2026-10-19"
+        "updated": "2026-12-09"
       },
       {
         "id": "site",
@@ -1101,6 +1268,137 @@
         ],
         "icon": "/icons/claude.svg",
         "updated": "2026-10-19"
+      },
+      {
+        "id": "selecta",
+        "slug": "selecta",
+        "name": "Selecta",
+        "status": "active",
+        "statusSince": "2026-10-26",
+        "date": "October 2026",
+        "githubUrl": null,
+        "tags": [
+          "Python",
+          "Claude Code",
+          "Telegram"
+        ],
+        "description": "A director agent for my Claude Code work, which I talk to on Telegram. The model only proposes. Code owns each gate.",
+        "longDescription": "Selecta writes briefs for Claude Code workers, starts each worker in its own git worktree and checks the result. It asks me on Telegram before each step that is not routine.\n\nThe model only proposes actions. Code decides which actions ask me, which only tell me and which it drops. Code also owns the pause and stop commands and the approvals.\n\nIn Cycle 1, each action that changes something asks me first. More freedom comes only in Cycle 2, after 30 clean live decisions in a row.\n\nWhen Claude cannot answer, for example at a usage limit or after a failed login, the director stops. It keeps the queued events and tells me once, with the cause.\n\nSince 2026-12-08, Selecta works only on loose ends: work that I left open in my repositories. I approve each loose end with one tap. Push, merge, deploy and delete stay with me.\n\nThe repository is private, and this page shows no code and no setup.",
+        "highlights": [
+          "A director agent on Telegram for my Claude Code work",
+          "Code, not the model, decides what asks me, what tells me and what it drops",
+          "Each worker runs in its own git worktree",
+          "Cycle 1: each action that changes something asks me first",
+          "The director stops and tells me once when Claude cannot answer",
+          "Since 2026-12-08: loose ends only, one approval for each",
+          "Push, merge, deploy and delete stay with me",
+          "Measured: 1,588 of 1,588 tests pass (pytest at af8f618, 2026-12-09)",
+          "Live since 2026-10-26, in a private repository"
+        ],
+        "statusNote": "live, private",
+        "updated": "2026-12-09"
+      },
+      {
+        "id": "glitchcam",
+        "slug": "glitchcam",
+        "name": "GLITCHCAM",
+        "status": "building",
+        "date": "November 2026",
+        "githubUrl": null,
+        "tags": [
+          "Swift",
+          "Metal",
+          "C++",
+          "VST3",
+          "macOS"
+        ],
+        "description": "A macOS app and VST3 plugin that puts webcam windows with glitch effects above a DAW, for screen-recorded music clips. Body movement and the beat mix the effects.",
+        "longDescription": "GLITCHCAM is a macOS app and a VST3 plugin. The core is Swift and Metal, and a C++ layer on the Steinberg VST 3 SDK makes the plugin. It shows my webcam in borderless windows that stay above the DAW. The windows never take the keyboard, so the DAW keeps its shortcuts.\n\nAn AUTO director reads body movement and the beat. From them it mixes five shader layers: datamosh, block tear, ASCII glyphs, a 1-bit dither and CRT and VHS decay. One master control with the name \"glitch\" sets the depth, and each layer has its own fader. Random moods and random hits change the mix, so the same movement does not give the same picture twice.\n\nKick and drop detection adapts to the input level. In a DAW, the beat comes from the track that holds the plugin. The standalone app reads an audio input.\n\nUp to 18 pop-up windows open where I move. Each one is a view onto one large camera picture, and it draws 30 frames each second. An option gives my face priority.\n\nThe control panel is the same in the app and in the plugin window of the DAW. All 21 settings are plugin parameters, so the DAW can automate them and store them in its presets and projects.\n\nIf the camera does not work, the panel shows one line and the camera window shows a message. The standalone app keeps its settings between starts. The custom controls have names and values for VoiceOver.\n\nThe code for license keys is in, but it stays off until the shop exists. Without a key, the app is a demo with a mark on the windows. A friends beta build is out for feedback, and its feedback button writes a diagnostics file. A GitHub check builds the app and the plugin and runs both tests. No other person confirmed a result yet, and the build is not signed or notarized.",
+        "highlights": [
+          "A macOS app and a VST3 plugin from one Swift and Metal core",
+          "Built with the Command Line Tools only, with no Xcode and no CMake",
+          "Windows stay above the DAW and never take the keyboard",
+          "Five shader layers, mixed from body movement and the beat",
+          "In a DAW, the beat comes from the plugin's own track",
+          "Up to 18 pop-up windows open where the movement is, at 30 fps",
+          "All 21 settings are plugin parameters for DAW automation and presets",
+          "Measured: self-test 22 checks and plugin smoke test 19 checks, all ok (2026-12-09)",
+          "Measured: 1 main and 18 pop-up windows use 1.0 ms of CPU for each 60 Hz tick on an M4 Pro (2026-12-09)",
+          "Camera problems show one line in the panel. The controls have VoiceOver names.",
+          "Friends beta out for feedback, not verified in other setups",
+          "Not signed or notarized, no Windows version, no Audio Unit"
+        ],
+        "statusNote": "friends beta out, not released",
+        "updated": "2026-12-09"
+      },
+      {
+        "id": "fm1",
+        "slug": "fm1",
+        "name": "fm1",
+        "status": "building",
+        "statusSince": "2026-12-07",
+        "date": "December 2026",
+        "githubUrl": "https://github.com/bmontt/fm1-web",
+        "tags": [
+          "JavaScript",
+          "Web MIDI",
+          "SysEx",
+          "IndexedDB",
+          "Python"
+        ],
+        "description": "A web page that installs community firmware on the M-VAVE FM-1 over USB MIDI, with a snapshot of the unit first. One real FM-1 ran it so far.",
+        "longDescription": "fm1 is a firmware switcher for the M-VAVE FM-1: a web page that installs a community firmware over USB MIDI. It uses Web MIDI with SysEx, so it needs Chrome or Edge on a computer. The page is plain static files, with no build step, no dependencies and no server code.\n\nThe page reads the identity of the firmware on the unit first. Then the user chooses a firmware from a list of 25. The page hosts 22 of them, each as the unchanged release file of a project with an open licence. FM-1 Drum, my own firmware, is one of the 22. Before an install, the page checks the size, the SHA-256 and the identity of the package. It writes only after the user confirms each line of a \"get ready\" list. While a write runs, the browser asks before the page closes.\n\nBefore a switch, the page can save a snapshot of the whole unit (1 MiB) in the browser. A later switch back can put that snapshot on the unit again, with the presets in it. A helper from M-Flasher reads the flash, and the page compares the read with a CRC-32 that the unit computes. The page names a snapshot from the firmware in it: it compares a CRC-32 of the firmware files with its packages.\n\nThe helper only reads before a fresh install. The install goes through the normal update route, which can continue after a stop. Only \"put a snapshot back\" writes through the helper.\n\nA simulated FM-1 inside the page runs each step for the demo and for the 27 tests. A Mac tool in the same repository does the same switch in the Terminal, with the unit in download mode.\n\nThe page is live at brodymontag.com/fm1. One real FM-1 ran it so far, on 2026-12-07. The identify step passed on two firmwares. One switch with a snapshot passed, and the page put that snapshot back on the unit. No real unit tested a refused helper, a lost cable, or a start from the firmware of M-VAVE or from Baud Girl.\n\nThe repository is public under GPL-3.0-only. The project is not affiliated with M-VAVE.",
+        "highlights": [
+          "A static web page: no build step, no dependencies, no server code",
+          "Web MIDI with SysEx, in Chrome or Edge on a computer",
+          "A list of 25 firmwares, with 22 hosted as unchanged release files",
+          "FM-1 Drum, my own firmware, is in the list",
+          "Size, SHA-256 and identity checks before an install",
+          "A snapshot of the whole unit (1 MiB) stays in the browser",
+          "A CRC-32 of the firmware files gives each snapshot its name",
+          "The helper only reads before a fresh install",
+          "The browser asks before the page closes during a write",
+          "Measured: 27 of 27 tests pass on a simulated FM-1 (2026-12-09)",
+          "A Mac tool does the same switch in download mode",
+          "One real FM-1 ran it: identify, a switch with a snapshot, the snapshot back",
+          "Live at brodymontag.com/fm1",
+          "GPL-3.0-only, in its own public repository"
+        ],
+        "statusNote": "live, one real FM-1 ran it",
+        "updated": "2026-12-09"
+      },
+      {
+        "id": "fm1-drum",
+        "slug": "fm1-drum",
+        "name": "FM-1 Drum",
+        "status": "active",
+        "statusSince": "2026-12-07",
+        "date": "December 2026",
+        "githubUrl": "https://github.com/bmontt/fm1-drum",
+        "tags": [
+          "C",
+          "Firmware",
+          "DSP",
+          "Python",
+          "M-VAVE FM-1"
+        ],
+        "description": "A drum sequencer firmware for the M-VAVE FM-1, with eight sample lanes, pattern tools and punch-in effects. One real FM-1 ran it, and its factory samples are weak.",
+        "longDescription": "FM-1 Drum is a firmware for the M-VAVE FM-1. It is a drum sequencer that plays samples. It is a fork of X0X by Charles Vestal, and X0X is a fork of Felucca. The licence is GPL-3.0-only.\n\nIt has eight sample lanes. Each lane has a sample adjuster with start, end, pitch, decay, filter, drive, crush and reverse. The sequencer has 64 steps, chance and cycle conditions, step locks, ratchets and a Euclidean fill. Punch-in effects play while a key is held: stutter, half speed, reverse and tape stop. A resampler records the output into a lane.\n\nOne list in the code, flashmap.h, decides what the firmware may write to the flash. The app slot, the area of the update loader and the sector of the chip are never written by the storage or the samples.\n\nThe host simulator runs the same app on a 1 MiB flash image. The command ./build.sh passed 51 tests on 2026-12-09. The release package has 609,682 bytes. The device image has 234,388 bytes in a slot of 581,564 bytes.\n\nThe first install on one real FM-1 passed on 2026-12-07. USB shows audio and MIDI only, and the sequencer and the sample lanes work. The factory samples are weak, and that is the open work. The old flash chip, the store of takes and the CPU load with all effects on are not tested on a real unit.\n\nThe repository is public, and the release v0.1.0 is a pre-release. The firmware switcher at brodymontag.com/fm1 lists it.",
+        "highlights": [
+          "A drum sequencer firmware for the M-VAVE FM-1, forked from X0X and Felucca",
+          "Eight sample lanes with an adjuster: start, end, pitch, decay, filter, drive, crush, reverse",
+          "64 steps, step locks, ratchets, a Euclidean fill and punch-in effects",
+          "One list in flashmap.h decides what the firmware may write to the flash",
+          "Measured: 51 of 51 host tests pass (2026-12-09)",
+          "Measured: 69 of 69 image checks pass with no FM-1 (2026-12-09)",
+          "Measured: the app image has 234,388 bytes, in a slot of 581,564 bytes",
+          "Reported: RAM for .data and .bss is 76,468 of 98,304 bytes (docs/DESIGN.md)",
+          "Reported: one real FM-1 ran it on 2026-12-07 (README)",
+          "Weak factory samples are a known limit",
+          "Pre-release v0.1.0, GPL-3.0-only, in a public repository"
+        ],
+        "statusNote": "pre-release, one real FM-1 ran it",
+        "updated": "2026-12-09"
       },
       {
         "id": "peak_finding",

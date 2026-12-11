@@ -293,5 +293,33 @@
     "pushed": true,
     "sha256": "2d5e9a5b19375a60377cca7d074993c2f7d9d80a808c88affe3f9921047728cd",
     "code": "    # ——— 2) Candidate detection + smart triplet scoring ———\r\n    for attempt in range(3):\r\n        # adaptive, SNR‐weighted smoothing\r\n        snr = compute_snr_normalized(data_uv, T)\r\n        sigma = base_sigma * (1 + 0.2*attempt)\r\n        adj_sigma = np.clip(sigma/(snr+0.1), 0.3*sigma, 4*sigma)\r\n        smooth = gaussian_filter1d(data_uv, sigma=adj_sigma)\r\n\r\n        # local‑SNR‐based prominence\r\n        prom = signal_std * (1 - 0.2*attempt)\r"
+  },
+  "fm1-drum/flash-map": {
+    "source": {
+      "repo": "fm1-drum",
+      "path": "firmware/src/app/flashmap.h",
+      "lines": [
+        10,
+        27
+      ],
+      "commit": "9b4f357f10e57cde03344e2ecef168ed02956595"
+    },
+    "pushed": true,
+    "sha256": "22972360c475fb0db737c83bb6236264cd7592275c8c1a26fe7de83b11f4e7a8",
+    "code": " *   0x00000 - 0x03FFF   boot head, loader                 never written\n *   0x04000 - 0x92FFF   the app slot (581,564 B of image)  never written\n *   0x93000 - 0x96FFF   unused                            never written\n *   0x97000 - 0x9EFFF   objects SOUND, PAT0, PAT1, SONG   (two 4 KiB sectors each: copies A, B)\n *   0x9F000 - 0x9FFFF   unused                            never written\n *   0xA0000 - 0xDBFFF   sample slots A, B, C              (80 KiB each: uploads, tools/upload_kit.py)\n *   0xDC000 - 0xDFFFF   objects PANEL, MOTION\n *   0xE0000 - 0xE4FFF   the update loader's staging area  never written by the storage\n *   0xE5000 - 0xE6FFF   unused                            never written\n *   0xE7000 - 0xFAFFF   sample slot R                     (80 KiB: the resampler's takes)\n *   0xFB000 - 0xFBFFF   unused                            never written\n *   0xFC000 - 0xFDFFF   object SET\n *   0xFE000 - 0xFEFFF   unused                            never written\n *   0xFF000 - 0xFFFFF   the chip's own sector             never written\n */\n#pragma once\n#include <stdint.h>\n"
+  },
+  "fm1-drum/flash-check": {
+    "source": {
+      "repo": "fm1-drum",
+      "path": "firmware/src/app/flashmap.h",
+      "lines": [
+        50,
+        54
+      ],
+      "commit": "9b4f357f10e57cde03344e2ecef168ed02956595"
+    },
+    "pushed": true,
+    "sha256": "5d716f91d9249754f8f3930197eb77dcf78a67ec42b858e9e02a8bda56a3fea6",
+    "code": "#define FMAP_IN(a, n, lo, hi) ((uint32_t)(a) >= (lo) && (uint32_t)(a) <= (hi) && (uint32_t)(n) <= (hi) - (uint32_t)(a))\n#define FMAP_STORE_OK(a, n) (FMAP_IN(a, n, FMAP_OBJ_LO, FMAP_OBJ_HI) || FMAP_IN(a, n, FMAP_OBJ2_LO, FMAP_OBJ2_HI) || \\\n                             FMAP_IN(a, n, FMAP_SET_LO, FMAP_SET_HI))\n#define FMAP_SAMPLE_OK(a, n) (FMAP_IN(a, n, FMAP_SLOT_LO, FMAP_SLOT_HI) || FMAP_IN(a, n, FMAP_SLOTR_LO, FMAP_SLOTR_HI))\n#define FMAP_WRITE_OK(a, n) (FMAP_STORE_OK(a, n) || FMAP_SAMPLE_OK(a, n))"
   }
 }
